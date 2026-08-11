@@ -52,14 +52,14 @@ typedef struct listNode {
     void add (ListNode **head, char value) {
 
         ListNode *NewNode = malloc(sizeof(ListNode));
-        
-        NewNode->data = value;
-        NewNode->nextptr = NULL;   
-        
-        if (NewNode == NULL) { 
+
+        if (NewNode == NULL) {
             printf("\nFailed to allocate memory\n");
             return;
-        } 
+        }
+
+        NewNode->data = value;
+        NewNode->nextptr = NULL;
 
         if (*head == NULL) {
             *head = NewNode; 
